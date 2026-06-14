@@ -1,0 +1,14 @@
+C:\Users\lukaa\work\C#\BackendProject\BackendProject\bin\Debug\net10.0\BackendProject.exe
+C:\Users\lukaa\work\C#\BackendProject\BackendProject\bin\Debug\net10.0\BackendProject.deps.json
+C:\Users\lukaa\work\C#\BackendProject\BackendProject\bin\Debug\net10.0\BackendProject.runtimeconfig.json
+C:\Users\lukaa\work\C#\BackendProject\BackendProject\bin\Debug\net10.0\BackendProject.dll
+C:\Users\lukaa\work\C#\BackendProject\BackendProject\bin\Debug\net10.0\BackendProject.pdb
+C:\Users\lukaa\work\C#\BackendProject\BackendProject\obj\Debug\net10.0\BackendProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lukaa\work\C#\BackendProject\BackendProject\obj\Debug\net10.0\BackendProject.AssemblyInfoInputs.cache
+C:\Users\lukaa\work\C#\BackendProject\BackendProject\obj\Debug\net10.0\BackendProject.AssemblyInfo.cs
+C:\Users\lukaa\work\C#\BackendProject\BackendProject\obj\Debug\net10.0\BackendProject.csproj.CoreCompileInputs.cache
+C:\Users\lukaa\work\C#\BackendProject\BackendProject\obj\Debug\net10.0\BackendProject.dll
+C:\Users\lukaa\work\C#\BackendProject\BackendProject\obj\Debug\net10.0\refint\BackendProject.dll
+C:\Users\lukaa\work\C#\BackendProject\BackendProject\obj\Debug\net10.0\BackendProject.pdb
+C:\Users\lukaa\work\C#\BackendProject\BackendProject\obj\Debug\net10.0\BackendProject.genruntimeconfig.cache
+C:\Users\lukaa\work\C#\BackendProject\BackendProject\obj\Debug\net10.0\ref\BackendProject.dll
